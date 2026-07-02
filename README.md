@@ -1,2 +1,2 @@
-# greenpulse-frontend
-GreenPulse citizen waste intelligence platform 
+# greenpulse
+GreenPulse - Ghana's Integrated Waste Intelligence Ecosystem (Global Challenge Lab 2026)
